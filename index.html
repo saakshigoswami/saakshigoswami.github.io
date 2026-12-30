@@ -1,649 +1,369 @@
-<!DOCTYPE HTML>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Saakshi Goswami</title>
+<meta name="claude:search" content="Personal portfolio website of Saakshi Goswami, currently at NIMHANS in Bengaluru. Told through personal photos: who Saakshi is, the move from engineering to neuropsychology, days in the lab at NIMHANS, listening to people as a counsellor, time with animals, a psychology YouTube channel, research and projects, and contact details.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d2a2e;--soft:#4b5a5f;--pine:#1f3338;--river:#2f6570;--mist:#e8eef0;--lilac:#ece8f3;--pad:clamp(22px,6vw,96px);--v:clamp(80px,10vw,150px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 18px/1.7 Mulish,system-ui,sans-serif;color:var(--ink);background:#fbfcfc}
+h1,h2,h3,dt{font-family:Marcellus,Georgia,serif;font-weight:400;text-wrap:balance}
+h2{font-size:clamp(35px,4.4vw,62px);line-height:1.12}
+p,dd{text-wrap:pretty}
+img{display:block;width:100%;height:auto;object-fit:cover}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid #d99a3d;outline-offset:4px}
+section{padding:var(--v) var(--pad)}
+.in{max-width:1240px;margin:auto}
+.big{font-size:clamp(21px,1.9vw,25px);line-height:1.55}
+h2+p{margin-top:24px}p+p{margin-top:18px}
 
-<html>
-	<head>
-		<title>SAAKSHI GOSWAMI</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
+/* opening */
+.top{position:relative;min-height:calc(100svh - 70px);overflow:hidden;background:#dcebe6;display:flex;flex-direction:column}
+.me{position:absolute;inset:0 auto 0 0;width:58%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 62%,transparent);mask-image:linear-gradient(90deg,#000 62%,transparent)}
+.me img{height:100%;object-position:50% 52%;transform-origin:42% 55%}
+.mo .me img{animation:near 16s ease-in-out infinite alternate}
+@keyframes near{to{transform:scale(1.07)}}
+/* window light travelling over the wall */
+.sun{position:absolute;inset:-20% -10%;pointer-events:none;filter:blur(16px);opacity:.75;background:repeating-linear-gradient(90deg,transparent 0 5.5%,rgba(255,255,255,.95) 5.5% 11.5%,transparent 11.5% 12.6%,rgba(255,255,255,.95) 12.6% 18.6%,transparent 18.6% 33%);-webkit-mask-image:linear-gradient(transparent 12%,#000 26% 47%,transparent 48.5% 51%,#000 52.5% 76%,transparent 90%);mask-image:linear-gradient(transparent 12%,#000 26% 47%,transparent 48.5% 51%,#000 52.5% 76%,transparent 90%);transform:skewX(-20deg)}
+.mo .sun{animation:sun 24s ease-in-out infinite alternate}
+@keyframes sun{from{transform:translateX(-9%) skewX(-26deg)}to{transform:translateX(11%) skewX(-12deg)}}
+.view{width:calc(100% - 2*var(--pad));max-width:1240px;margin:0 auto clamp(36px,6vh,60px);border-radius:12px;display:grid;grid-template-columns:36% 1fr;align-items:center;padding:0;overflow:hidden;background:var(--river);color:#fff}
+.view h2{padding:20px 20px 20px 36px;font-size:clamp(28px,2.7vw,42px)}
+.sky{overflow:hidden}.sky img{display:block;width:100%;height:auto}
+@keyframes near{to{transform:scale(1.07)}}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px clamp(8px,.9vw,14px);justify-content:center;padding:12px 16px;background:var(--pine);color:#fff;font-weight:500;font-size:17px;line-height:1.4}
+nav a{text-decoration:none;padding:6px 15px;border-radius:99px;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.07);color:#fff;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,border-color .15s}nav a:hover,nav a:active{background:#fff;border-color:#fff;color:var(--ink)}nav a:focus-visible{outline:3px solid #f3c667;outline-offset:3px}
+#motion{margin:0;padding:6px 8px;border-radius:99px;background:transparent;border:0;box-shadow:none;color:#c9d8db;font-weight:500;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+#motion:hover{background:#dcebe6;color:var(--ink)}
+.name{position:relative;z-index:3;margin:auto 0 auto 52%;padding:0 var(--pad) 6vh 0}
+h1{font-size:clamp(56px,7.6vw,128px);line-height:.96}
+.name p{font-size:clamp(18px,1.6vw,23px);line-height:1.55;margin-top:28px;max-width:28em;font-weight:500}
 
-		<!-- Header -->
-			<section id="header">
-				<header>
-					<span class="image avatar"><img src="images/avatar2.jpeg" alt="" /></span>
-					<h1 id="logo"><a href="#">Sakshi Goswami</a></h1>
-					
-					<p>I am a Data Science Professional.<br />I've  strong  skills in SQL, SAS, Machine Learning ,Computer Vision, Model  Development  and  Python.
-					</p>
-				</header>
-				<nav id="nav">
-					<ul>
-						<li><a href="#one" class="active">About</a></li>
-						<li><a href="#two">Things I Can Do</a></li>
-						<li><a href="#three">Qualifications</a></li>
-						<li><a href="#four">Projects</a></li>
-						<li><a href="#five">Languages and Tools</a></li>
-						<li><a href="#six">A Few Accomplishments</a></li>
-						<li><a href="#seven">Certifications</a></li>
-						<li><a href="#eight">Publications & Appearances</a></li>
-					</ul>
-				</nav>
-				<footer>
-					<ul class="icons">
-						
-						<li><a href="https://www.facebook.com/sakshi.goswami.733?mibextid=ZbWKwL" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-						<li><a href="https://instagram.com/10sakshigoswami?igshid=ZGUzMzM3NWJiOQ==" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="https://github.com/gosurvashi29" class="icon brands fa-github"><span class="label">Github</span></a></li>
-						<li><a href="mailto:10sakshi1999@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-						<li>
+.now{display:flex;align-items:center;gap:18px;margin-top:28px;max-width:640px}.now img{width:78px;flex:none}.name .now p{margin:0;max-width:410px}
+.name .seek{width:fit-content;margin-top:24px;padding:16px 24px;border-radius:10px;font-weight:700;color:#fff;background:var(--river);box-shadow:0 10px 24px rgba(31,51,56,.2)}
 
-							
-							
-							 
-								<a href="https://www.linkedin.com/in/saakshi-goswami-71034b175" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-222222?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/hgdsandakalum/)](https://www.linkedin.com/in/hgdsandakalum/"></a></li>
-					</ul>
-				</footer>
-			</section>
+/* who */
+.who{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,7vw,110px);align-items:center}
+.duo{position:relative;overflow:hidden;max-width:470px}
+.mo .duo::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(70% 60% at 9% 86%,rgba(255,176,84,.5),transparent 70%);animation:glow 3.6s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.35}22%{opacity:.8}38%{opacity:.5}61%{opacity:1}79%{opacity:.55}}
+.duo img{aspect-ratio:4/5}
+.who p{max-width:36em}
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+/* journey */
+#journey{background:var(--mist)}
+.way{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,7vw,110px)}
+ol{list-style:none;padding:0 0 0 44px;margin-top:48px;position:relative}
+ol::before,ol::after{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;background:#bccbd0}
+ol::after{background:var(--river);transform:scaleY(var(--p,1));transform-origin:top}
+ol li{position:relative;padding:0 0 clamp(48px,9vh,96px);transition:opacity .6s}
+ol li:last-child{padding-bottom:0}
+ol li::before{content:"";position:absolute;z-index:1;left:-44px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--river);box-shadow:0 0 0 6px var(--mist);transition:background .5s,transform .5s}
+.mo ol li:not(.on){opacity:.38}.mo ol li:not(.on)::before{background:#bccbd0;transform:scale(.7)}
+ol span{font-weight:600;color:var(--river)}
+h3{font-size:29px;line-height:1.3}
+@media(min-width:861px){.way>div:first-child{padding-bottom:16vh}}
+.stage{position:sticky;top:12vh;height:76vh;max-height:680px}
+.stage img{position:absolute;inset:0;height:100%;object-position:50% 25%;clip-path:inset(100% 0 0 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.stage img.on{clip-path:inset(0)}
 
-				<!-- Main -->
-					<div id="main">
+/* nimhans */
+.gate{padding:clamp(24px,5vh,56px) var(--pad) 0}
+.scene{position:relative;max-width:1240px;margin:auto;height:clamp(430px,56svh,540px);border-radius:12px;display:flex;align-items:flex-end;overflow:hidden;background:#101f25;color:#fff;clip-path:inset(calc((1 - var(--p,1))*18%) calc((1 - var(--p,1))*26%));will-change:clip-path}
+.scene img{position:absolute;inset:0;height:100%;object-position:50% 50%}
+.scene::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(transparent 46%,rgba(16,31,37,.84) 70%,rgba(16,31,37,.96))}
+.reel{padding:0;height:auto}
+.pin{padding:clamp(16px,3vh,36px) 0 clamp(72px,14vh,140px);overflow:hidden}
+.lead{display:grid;grid-template-columns:.62fr 1.38fr;gap:18px clamp(36px,5vw,80px);align-items:center;position:relative;z-index:2;padding:0 36px 24px;width:100%}.lead h2{font-size:clamp(34px,3.2vw,50px)}
+.lead p{margin:0;font-size:19px;line-height:1.45;font-weight:500}
+#eeg{display:block;width:100%;height:clamp(60px,11vh,120px);margin:14px 0}
+.reelbox{position:relative;--rh:min(38svh,380px)}
+.strip{overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}.strip::-webkit-scrollbar{display:none}
+.row{display:flex;gap:18px;width:max-content;padding:0 var(--pad)}
+.row figure{margin:0}.row img{display:block;height:var(--rh);width:auto;max-width:none}
+.row .wide{aspect-ratio:2.1;object-position:50% 40%}
+.row figcaption{margin-top:12px;text-align:center;font-size:21px;font-weight:700;color:var(--river)}
+.go{position:absolute;top:calc(var(--rh)/2 - 29px);width:58px;height:58px;margin:0;padding:0;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--pine);box-shadow:0 6px 20px rgba(20,35,40,.38)}
+.go:hover{background:#ffd23f;color:var(--pine)}.go[disabled]{opacity:0;pointer-events:none}.go svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.go.prev{left:16px}.go.next{right:16px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(36px,7vw,110px)}
+dl>div{padding:24px 0;border-top:1px solid #c9d4d7}
+dt{font-size:25px;line-height:1.3;color:var(--river)}
+dd{margin:6px 0 0;color:var(--soft)}
+dl>.shot{border-top:0;padding-top:0}
+.shot dd:first-child{margin:0 0 20px;overflow:hidden;border:1px solid #c9d4d7}.shot img{aspect-ratio:1.4;object-position:var(--x,50%) var(--y,50%)}
+.facts dl{margin-top:36px}.facts dd:last-child{font-size:18px;line-height:1.5;max-width:34em}.facts dt{font-size:25px}
+@media(min-width:861px){.facts{height:100svh;min-height:600px;max-height:1100px;padding-block:clamp(20px,3.4vh,40px)}
+.facts .in{height:100%;display:flex;flex-direction:column}
+.facts dl{flex:1;min-height:0;margin-top:clamp(12px,2vh,24px);grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:clamp(16px,2.6vh,30px) clamp(28px,3vw,52px)}
+.facts .shot{padding:0;min-height:0;display:flex;flex-direction:column}
+.facts .shot dd:first-child{flex:1;min-height:0;margin:0 0 10px;border-radius:10px}.facts .shot img{height:100%;aspect-ratio:auto}
+.facts dt{font-size:26px;line-height:1.25}
+.facts dd:last-child{margin-top:2px;font-size:18px;line-height:1.42;max-width:none;min-height:77px}}
+@media(min-width:861px) and (max-height:760px){.facts .in{justify-content:center}.facts dl{flex:none;grid-template-columns:repeat(4,1fr);grid-template-rows:auto;gap:26px}.facts .shot dd:first-child{flex:none}.facts .shot img{height:auto;aspect-ratio:1.4}.facts dt{font-size:24px}}
 
-						<!-- One -->
-							<section id="one">
-								<div class="image main" data-position="center">
-									<img src="images/base.png" alt="" />
-								</div>
-								<div class="container">
-									<header class="major">
-										<!--<h2>Profile</h2>-->
-										<!--p>Detail oriented data analyst 
-professional.  | Trained in Artificial Intelligence and Machine Learning, Computer Vision, Embedded Systems and Robotics.<br />
-										 </p-->
-										 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=051015&width=435&lines=Hey!+It's+Saakshi!%F0%9F%91%8B+;I'm+a+Data+Science+Professional." alt="Typing SVG" /></a>
-									</header>
-			
-								
-									<p>I'm a detail oriented and passionate engineer, working in Data Science since Nov2021, having 1.5+ years of
-										experience in analyzing banking/financial and customer datasets to identify opportunities for improvement, developing solutions with the team to enhance business and customer experiences. 
-										I've strong skills in Data Analytics, SQL,SAS, BI Tools and Machine Learning.
+/* listening */
+.lilac{background:var(--lilac);overflow:clip}
+.hear{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.hear img{aspect-ratio:4/5;object-position:50% 25%}
+.soft{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(48px,6vw,80px)}
+.soft img{aspect-ratio:3/4}
+.soft img{--dx:calc((1.5 - var(--i))*(100% + 16px));--q:calc(1 - var(--p,1));transform:translate(calc(var(--dx)*var(--q)),calc(var(--dy,0px)*var(--q))) rotate(calc((var(--i) - 1.5)*7deg*var(--q)));border:8px solid #fff;box-shadow:0 14px 34px rgba(40,34,62,.16);transition:scale .5s}
+.soft img:hover{scale:1.05;z-index:2;position:relative}
+.soft :nth-child(1){--i:0}.soft :nth-child(2){--i:1}.soft :nth-child(3){--i:2}.soft :nth-child(4){--i:3}
+.soft+p{margin:56px 0 0;max-width:34em}
 
+/* people */
+.work{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px clamp(28px,4vw,64px);margin-top:44px}
+.how{font-size:clamp(30px,3vw,42px)}
+.band{background:#eef3fb;padding-block:clamp(30px,5vh,56px) clamp(40px,6vh,70px)}.band .work{margin-top:18px}.band .how{font-size:clamp(26px,2.3vw,34px)}.band .work h3{font-size:23px}.band .work p{font-size:17px;line-height:1.5}
+.band .work>div{display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-content:start}.band .ico{grid-row:span 2;width:58px;height:58px;margin:0}.band .ico svg{width:29px;height:29px}.band .work p{margin-top:4px}
+.ico{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:#fff;margin-bottom:20px}
+.ico svg{width:42px;height:42px;fill:none;stroke:var(--river);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.work h3{color:var(--river);font-size:26px}
+.work p{margin-top:8px;color:var(--soft)}
 
-										If you wish to learn more about my engineering skills check out my</br><a href="https://github.com/gosurvashi29"> GitHub profile.</a></br><a href="https://drive.google.com/file/d/1awi7FD9eP1XRM_F9X-YIIlZgjUOpzYjP/view?usp=sharing">Get my detailed Resume</a></p>
-								
-								</div>
-							</section>
+/* channel */
+#channel{background:var(--pine);color:#fff;overflow:clip}
+.tube{display:grid;grid-template-columns:.62fr 1.38fr;gap:clamp(36px,8vw,130px);align-items:center;max-width:1080px}
+.tube img{aspect-ratio:9/15}
+.tube ul{list-style:none;padding:0;margin:32px 0}
+.tube li{font:400 clamp(21px,2vw,27px)/1.4 Marcellus,Georgia,serif;padding:14px 0;border-top:1px solid rgba(255,255,255,.28)}
 
-						<!-- Two -->
-							<section id="two">
-								<div class="container">
-									<h3>Things I Can Do</h3>
-									
-									<ul class="feature-icons">
-										<li class="icon solid fa-code">I can code in Python, SAS, SQL. </li>
-										<li class="icon solid fa-cubes">I can create cool Power BI dashboards.</li>
-										<li class="icon solid fa-book">I own good knowledge about analytics and business valuation.</li>
-										
-										<li class="icon solid fa-bolt">I can watch science fiction series for hours without any breaks!</li>
-										<li class="icon solid fa-users">I can do decision making by using ML Algorithms.</li>
-										<li class="icon solid fa-coffee">Can make delicious coffee!!</li>
-									</ul>
-								</div>
-							</section>
-					<!-- Three -->
-<section id="three">
-	<div class="container">
-		<h3>Qualifications</h3>
-		<p></p>
-		<div class="features">
-		
-			<article>
-				<a href="#" class="image"><img src="images/pic04..jpg" alt="" /></a>
-				<div class="inner">
-					<h4>Bachelor of Technology(May 2022)</h4>
-					<p>JECRC College of Engineering</br>
-						Major Project: 
-						Healthband- Fitness Tracker : A Smart Assistant for Elderly people. Detects medical emergency, fall, heart rate and stress. 
-						</p>
-				</div>
-			</article>
-			
-		</div>
-	</div>
-</section>		
-<!-- Four -->
-<section id="four">
-	<div class="container">
-		<h3>Projects</h3>
-		<p></p>
-		<div class="features">
-			<article>
-				<a href="#" class="image"><img src="images/picbody.jpeg" alt="" /></a>
-				<div class="inner">
-					<h4>Body Posture Detection System </h4>
-					<p>A system that detects and tracks human body posture in real-time using Mediapipe and image segmentation techniques.
-						</p>
-				</div>
-			</article>
-			<article>
-				<a href="#" class="image"><img src="images/pich.jpeg" alt="" /></a>
-				<div class="inner">
-					<h4>Health-Band Fitness Tracker</h4>
-					<p>A smart Assistant for Elderly people. Detects medical emergency, fall, heart rate and stress.</p>
-				</div>
-			</article>
-			<article>
-				<a href="#" class="image"><img src="images/picgas.jpeg" alt="" /></a>
-				<div class="inner">
-					<h4>Customer Retention using BT request prediction model</h4>
-					<p>BT request prediction to predict which customer is more likely to transfer his/her balance to another bank. It is helping Retention team to retain its existing customers.
-						</p>
-				</div>
-			</article>
-			<article>
-				<a href="#" class="image"><img src="images/picrfid.jpeg" alt="" /></a>
-				<div class="inner">
-					<h4>Bounce Model using SAS, SQL, and Python </h4>
-					<p>	A  system that predicts which customers are going to bounce their EMI in coming months..
-						
-						</p>
-				</div>
-			</article>
-			<article>
-				<a href="#" class="image"><img src="images/picpark.jpg" alt="" /></a>
-				<div class="inner">
-					<h4>Parkinson’s Disease Detection Using SVM</h4>
-					<p>A system that detects Parkinson's disease using Support Vector Machine classification. It analyzes voice and movement patterns to provide an accurate diagnosis and has applications in early detection and monitoring of the disease.
-						
-						</p>
-				</div>
-			</article>
-		</div>
-	</div>
-</section>
-<!-- Five -->
-<section id="five">
-	<div class="container">
-<h3 align="left">Languages and Tools:</h3>
-<img align="right" margin-top="20px" height="270px" alt="GIF" src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" />
-<p style="display: inline-block;" align="center">
-  <kbd>
-    
-	   <ul>
-						<li>Advance SAS</li>
-						<li>SQL</li>
-						<li>Python</li>
-						<li>RDBMS, Data Pipelines ETL/ELT</li>
-						<li>Machine Learning</li>
-						<li>Deep Learning</li>
-						<li>Computer Vision</li>
-						<li>NLP</li>
-					</ul>
-</div>
-</section>
-						<!-- Six -->
-							<section id="six">
-								<div class="container">
-									<h3>A Few Accomplishments</h3>
-									<p></p>
-									<div class="features">
-										<article>
-											<a href="#" class="image"><img src="images/pic.jpeg" alt="" /></a>
-											<div class="inner">
-												<h4>Achieved first position in BIT Jaipur for theater in 2020.</h4>
-												
-											</div>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/picmn.jpeg" alt="" /></a>
-											<div class="inner">
-												<h4>Achieved second position in Manipal University for poetry in 2020.</h4>
-												
-											</div>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pictf.jpeg" alt="" /></a>
-											<div class="inner">
-												<h4>Worked as a script writer for Drama group face and footlights , Jecrc College in 2018-2020.</h4>
-												
-											</div>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic03.jpeg" alt="" /></a>
-											<div class="inner">
-												<h4>Achieved first position in IIT jodhpur for poetry 2019. </h4>
-												
-											</div>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/picbask2.jpeg" alt="" /></a>
-											<div class="inner">
-												<h4>Played basketball at state level in 2018.  </h4>
-												
-											</div>
-										</article>
-									</div>
-								</div>
-							</section>
-					<!-- Seven -->
-					<section id="seven">
-						<div class="container">
-							<h3>Certifications</h3>
-							<p></p>
-							<div class="features">
-								<article>
-									<a href="#" class="image"><img src="images/picbci.jpeg" alt="" /></a>
-									<div class="inner">
-										<h4>BCI & Neurotechnology Spring School</h4>
-										<p> g.tec medical engineering, Vienna, Austria</br> 
-											Successfully participated in the
-BCI & Neurotechnology Spring School
-from 17 to 26 of April, 2023 and
-earned 14 credits. The virtual Spring School was g.tec’s educational highlight of the year. 15787 persons participated from 113 countries making it the biggest neurotechnology event of the world.
-											
-											</p>
-									</div>
-								</article>
-								<article>
-									<a href="#" class="image"><img src="images/picai.jpeg" alt="" /></a>
-									<div class="inner">
-										<h4>Data Analysis with Python </h4>
-										<p>OpenClassrooms</br>
-											This course teaches how to use and write the basic functions of Python to analyze data, different manipulation techniques and EDA.
-											</p>
-									</div>
-								</article>
-								
-							</div>
-						</div>
-					</section>	
-<!-- Eight -->
-					<section id="eight">
-						<div class="container">
-							<h3>Publications & Appearances</h3>
-						
-							<p>Saakshi Goswami, “Enhancing Elderly Well-being: An Embedded Robust Fitness Tracker for Holistic Mental and Physical Health Monitoring”, IJETCR, vol. 11, no. 3, May 2023.</br>If you wish to learn more<a href="https://ijetcr.org/index.php/ijetcr/article/view/549"> Click here.</a></p>
-						
-						</div>
-					</section>
-						<!-- Seven 
-							<section id="seven">
-								<div class="container">
-									<h3>Contact Me</h3>
-									<p>Integer eu ante ornare amet commetus vestibulum blandit integer in curae ac faucibus integer non. Adipiscing cubilia elementum integer. Integer eu ante ornare amet commetus.</p>
-									<form method="post" action="#">
-										<div class="row gtr-uniform">
-											<div class="col-6 col-12-xsmall"><input type="text" name="name" id="name" placeholder="Name" /></div>
-											<div class="col-6 col-12-xsmall"><input type="email" name="email" id="email" placeholder="Email" /></div>
-											<div class="col-12"><input type="text" name="subject" id="subject" placeholder="Subject" /></div>
-											<div class="col-12"><textarea name="message" id="message" placeholder="Message" rows="6"></textarea></div>
-											<div class="col-12">
-												<ul class="actions">
-													<li><input type="submit" class="primary" value="Send Message" /></li>
-													<li><input type="reset" value="Reset Form" /></li>
-												</ul>
-											</div>
-										</div>
-									</form>
-								</div>
-							</section>
+.watch{display:inline-flex;align-items:center;gap:14px;cursor:pointer;box-shadow:0 5px 0 #b98a2c,0 12px 22px rgba(0,0,0,.28);background:#f3c667;color:var(--ink);font-weight:700;font-size:19px;line-height:1.3;text-decoration:none;padding:15px 28px 15px 20px;border-radius:12px;transition:background .15s,transform .15s,box-shadow .15s}
+.watch svg{width:34px;height:34px;flex:none}.watch circle{fill:#c4302b}.watch path{fill:#fff}
+.watch:active{transform:translateY(5px)!important;box-shadow:0 0 0 #b98a2c,0 3px 8px rgba(0,0,0,.3)!important}
+.watch:hover{background:#ffd980;transform:translateY(-2px)}
 
-						<!-- Five -->
-						<!--
-							<section id="five">
-								<div class="container">
-									<h3>Elements</h3>
+/* contact */
+#contact{position:relative;overflow:hidden;padding:0;height:100vh;height:100svh;min-height:600px;background:#a9adb3}
+#contact>img{position:absolute;inset:0;height:100%;object-position:50% 62%}
+#contact .fog{opacity:.8}
+.fog{position:absolute;z-index:1;inset:0 -40%;pointer-events:none;background:radial-gradient(38% 20% at 30% 34%,rgba(240,244,245,.75),transparent 70%),radial-gradient(34% 16% at 74% 52%,rgba(240,244,245,.6),transparent 70%),radial-gradient(30% 13% at 52% 66%,rgba(240,244,245,.45),transparent 70%)}
+.mo .fog{animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateX(-22%)}to{transform:translateX(24%)}}
 
-									<section>
-										<h4>Text</h4>
-										<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-										This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-										This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-										<hr />
-										<header>
-											<h4>Heading with a Subtitle</h4>
-											<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-										</header>
-										<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-										<header>
-											<h5>Heading with a Subtitle</h5>
-											<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-										</header>
-										<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-										<hr />
-										<h2>Heading Level 2</h2>
-										<h3>Heading Level 3</h3>
-										<h4>Heading Level 4</h4>
-										<h5>Heading Level 5</h5>
-										<h6>Heading Level 6</h6>
-										<hr />
-										<h5>Blockquote</h5>
-										<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-										<h5>Preformatted</h5>
-										<pre><code>i = 0;
+/* resume tab */
+#resume{display:none;padding-top:clamp(28px,4vw,56px)}
+#home{display:none}
+.cv #resume{display:block}.cv #home{display:block}
+.cv main,.cv #contact,.cv .top{display:none}
+.cv #cvtab{border-color:#fff}
+.sheet{max-width:900px;margin:auto;font-size:17px;line-height:1.6}
+.sheet .head{display:flex;justify-content:space-between;align-items:flex-start;gap:32px}
+.sheet .head img{width:132px;flex:none}
+.sheet h2{font-size:clamp(36px,4.4vw,54px);color:var(--river);margin-bottom:10px}
+.sheet .head p{margin:2px 0 0}.sheet .role{color:var(--river)}
+.sheet h3{font-size:25px;color:var(--river);border-bottom:1px solid var(--river);margin:34px 0 12px;padding-bottom:4px}
+.sheet p+p,.sheet ul+p{margin-top:8px}
+.sheet .r{display:flex;justify-content:space-between;gap:4px 24px}.sheet .r span:last-child{flex:none;color:var(--soft)}
+.sheet ul{padding-left:24px;margin:4px 0 0}.sheet li{margin:3px 0}
+@media(max-width:600px){.sheet .r{flex-direction:column}.sheet .head{gap:16px}.sheet .head img{width:92px}.sheet .head p{overflow-wrap:anywhere}}
 
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
+/* motion that runs when things come into view */
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em;margin-bottom:-.12em}
+.w>i{display:inline-block;font-style:normal}
+.mo .w>i{transform:translateY(112%);transition:transform .95s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--n)*75ms)}
+.mo .in-view .w>i{transform:none}
+.mo .open{clip-path:inset(0 0 100% 0);scale:1.08;transition:clip-path 1.2s cubic-bezier(.7,0,.2,1),scale 1.6s cubic-bezier(.2,.8,.2,1)}
+.mo .in-view>.open{clip-path:inset(0);scale:1}
+.mo .tube li{opacity:0;transform:translateX(60px);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.mo .tube li:nth-child(2){transition-delay:.15s}.mo .tube li:nth-child(3){transition-delay:.3s}
+.mo .in-view li{opacity:1;transform:none}
+.talk{position:relative;z-index:3;padding:clamp(48px,9vh,96px) var(--pad) 0}
+.links{padding-bottom:8px;display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.talk p{max-width:30em;font-weight:500;font-size:20px}
+.mail{display:inline-block;font:600 clamp(22px,2.9vw,38px)/1.2 Mulish,sans-serif;margin-top:30px;overflow-wrap:anywhere}
+button{display:block;font:600 16px Mulish,sans-serif;color:#fff;background:var(--pine);border:0;padding:14px 26px;margin-top:24px;cursor:pointer}
+button:hover{background:var(--river)}
+
+@media(max-width:860px){
+ body{font-size:17px}
+ .top{min-height:0}
+ .me{position:relative;width:100%;height:62svh;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+ .me img{object-position:40% 62%}
+ nav{gap:9px 8px;padding:13px var(--pad);font-size:16px}nav a{padding:7px 13px}
+ .view{display:block}.view h2{padding:26px 20px 20px}
+ nav{justify-content:flex-start}
+ .name{margin:0;padding:8px var(--pad) 56px}.name p{margin-top:18px}.now{gap:14px;margin-top:20px}.now img{width:64px}
+ h1{font-size:clamp(52px,16vw,96px)}
+ .who,.way,.lead,.hear,.work,.tube{grid-template-columns:1fr}
+ .way{display:flex;flex-direction:column}
+ .stage{position:relative;top:0;order:0;height:auto;max-height:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+ .stage img{position:static;height:auto;aspect-ratio:3/4;clip-path:none}
+ .scene{height:auto;padding-top:56vw}.scene img{height:66vw;bottom:auto;object-position:52% 40%}.scene::before{background:linear-gradient(transparent 28vw,rgba(16,31,37,.7) 52vw,#101f25 65vw)}.lead{padding:0 20px 24px}.lead p{font-size:17px}.reelbox{--rh:min(32svh,280px)}
+ .row figcaption{font-size:19px}.go{width:50px;height:50px;top:calc(var(--rh)/2 - 25px)}.go.prev{left:8px}.go.next{right:8px}
+ dl{grid-template-columns:1fr}
+ .soft{grid-template-columns:1fr 1fr;gap:12px}
+ .soft :nth-child(1){--i:1;--dy:50%}.soft :nth-child(2){--i:2;--dy:50%}.soft :nth-child(3){--i:1;--dy:-50%}.soft :nth-child(4){--i:2;--dy:-50%}
+ .tube img{max-width:250px}
 }
+</style></head><body>
 
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-									</section>
+<nav aria-label="Sections"><a href="#home" id="home">Home</a><a href="#resume" id="cvtab">My resume</a><a href="#who">Who is Saakshi</a><a href="#journey">My journey</a><a href="#mywork">My work</a><a href="#nimhans">NIMHANS</a><a href="#channel">My YouTube channel</a><a href="#contact">Contact</a><button type="button" id="motion" aria-pressed="false">Play motion</button></nav>
+<header class="top">
+<div class="sun" aria-hidden="true"></div>
+<div class="me"><img src="cover.jpg" width="1200" height="1600" alt="Saakshi in a lavender kurta, smiling, resting one cheek on a hand"></div>
+<div class="name">
+<h1 class="t">Saakshi Goswami</h1>
+<div class="now"><p>Currently at the <b>National Institute of Mental Health and Neuro Sciences (NIMHANS)</b>, Bengaluru</p><img src="brain.png" width="280" height="292" alt=""></div>
+<p class="seek">Actively looking for a part-time consulting psychologist/therapist role</p>
+</div>
+</header>
 
-									<section>
-										<h4>Lists</h4>
-										<div class="row">
-											<div class="col-6 col-12-xsmall">
-												<h5>Unordered</h5>
-												<ul>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Sagittis adipiscing lorem eleifend.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ul>
-												<h5>Alternate</h5>
-												<ul class="alt">
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Sagittis adipiscing lorem eleifend.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ul>
-											</div>
-											<div class="col-6 col-12-xsmall">
-												<h5>Ordered</h5>
-												<ol>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Etiam vel felis at lorem sed viverra.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-													<li>Dolor pulvinar etiam magna etiam.</li>
-													<li>Etiam vel felis at lorem sed viverra.</li>
-													<li>Felis enim feugiat dolore viverra.</li>
-												</ol>
-												<h5>Icons</h5>
-												<ul class="icons">
-													<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-													<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-													<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-													<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-													<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-													<li><a href="#" class="icon brands fa-tumblr"><span class="label">Tumblr</span></a></li>
-												</ul>
-											</div>
-										</div>
-										<h5>Actions</h5>
-										<ul class="actions">
-											<li><a href="#" class="button primary">Default</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt">Default</a></li>
-										</ul>
-										<ul class="actions small">
-											<li><a href="#" class="button primary small">Small</a></li>
-											<li><a href="#" class="button small">Small</a></li>
-											<li><a href="#" class="button alt small">Small</a></li>
-										</ul>
-										<div class="row">
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary">Default</a></li>
-													<li><a href="#" class="button">Default</a></li>
-													<li><a href="#" class="button alt">Default</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6 col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary small">Small</a></li>
-													<li><a href="#" class="button small">Small</a></li>
-													<li><a href="#" class="button alt small">Small</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary fit">Default</a></li>
-													<li><a href="#" class="button fit">Default</a></li>
-													<li><a href="#" class="button alt fit">Default</a></li>
-												</ul>
-											</div>
-											<div class="col-3 col-6-medium col-12-xsmall">
-												<ul class="actions stacked">
-													<li><a href="#" class="button primary small fit">Small</a></li>
-													<li><a href="#" class="button small fit">Small</a></li>
-													<li><a href="#" class="button alt small fit">Small</a></li>
-												</ul>
-											</div>
-										</div>
-									</section>
+<main>
+<section id="who"><div class="in who">
+<div class="duo"><img class="open" src="candle.jpg" width="900" height="1125" alt="Saakshi smiling in warm candlelight, head resting on one hand"></div>
+<div><h2 class="t">Who is Saakshi?</h2>
+<p class="big">I am an engineer who became curious about people, and chose psychology.</p>
+<p>I bring double master’s training in Clinical Psychology and Neuroscience. At NIMHANS I do research on emotion and the brain.</p>
+<p>I chose to study psychology to understand mental disorders, and neuroscience to trace the connections behind them. But sitting with people tells me what it feels like to live with it.</p></div>
+</div></section>
 
-									<section>
-										<h4>Table</h4>
-										<h5>Default</h5>
-										<div class="table-wrapper">
-											<table>
-												<thead>
-													<tr>
-														<th>Name</th>
-														<th>Description</th>
-														<th>Price</th>
-													</tr>
-												</thead>
-												<tbody>
-													<tr>
-														<td>Item One</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Two</td>
-														<td>Vis ac commodo adipiscing arcu aliquet.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Three</td>
-														<td> Morbi faucibus arcu accumsan lorem.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Four</td>
-														<td>Vitae integer tempus condimentum.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Five</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-												</tbody>
-												<tfoot>
-													<tr>
-														<td colspan="2"></td>
-														<td>100.00</td>
-													</tr>
-												</tfoot>
-											</table>
-										</div>
+<section id="journey"><div class="in way">
+<div><h2 class="t">From engineering to neuropsychology</h2>
+<p>More than three years in industry led me to psychology. Each step still shapes how I work with people.</p>
+<ol>
+<li><span>2018 – 2022</span><h3>Engineering</h3><p>B.Tech in Electronics and Communication. I learned to stay patient with a hard problem.</p></li>
+<li><span>From 2021</span><h3>Industry</h3><p>Data Analyst at Aavas Financiers, then Decision Science Analyst at Accenture. I learned to find the pattern behind what I was shown.</p></li>
+<li><span>The turn</span><h3>Clinical Psychology</h3><p>M.A. in Clinical Psychology. I moved from studying data to understanding people.</p></li>
+<li><span>2025 – 2027</span><h3>Neuroscience</h3><p>M.Sc. in Neuroscience and research at NIMHANS, where I study core neuroscience and how to establish causality.</p></li>
+</ol></div>
+<div><div class="stage">
+<img class="on" src="engineering.jpg" width="720" height="1030" alt="Saakshi smiling outdoors under a grey sky">
+<img src="office.jpg" width="648" height="894" alt="Saakshi in a work lanyard, sitting on a cafe table">
+<img src="nimhans-me.jpg" width="1000" height="1200" alt="Saakshi wearing a green NIMHANS lanyard">
+</div></div>
+</div></section>
 
-										<h5>Alternate</h5>
-										<div class="table-wrapper">
-											<table class="alt">
-												<thead>
-													<tr>
-														<th>Name</th>
-														<th>Description</th>
-														<th>Price</th>
-													</tr>
-												</thead>
-												<tbody>
-													<tr>
-														<td>Item One</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Two</td>
-														<td>Vis ac commodo adipiscing arcu aliquet.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Three</td>
-														<td> Morbi faucibus arcu accumsan lorem.</td>
-														<td>29.99</td>
-													</tr>
-													<tr>
-														<td>Item Four</td>
-														<td>Vitae integer tempus condimentum.</td>
-														<td>19.99</td>
-													</tr>
-													<tr>
-														<td>Item Five</td>
-														<td>Ante turpis integer aliquet porttitor.</td>
-														<td>29.99</td>
-													</tr>
-												</tbody>
-												<tfoot>
-													<tr>
-														<td colspan="2"></td>
-														<td>100.00</td>
-													</tr>
-												</tfoot>
-											</table>
-										</div>
-									</section>
+<section id="mywork" class="facts"><div class="in">
+<h2 class="t">My work</h2>
+<dl>
+<div class="shot"><dd><img class="open" style="--x:20%;--y:85%" src="device3.jpg" width="1700" height="892" alt="Saakshi’s hand holding the small black device, with its sensor leads and breathing tube on a table"></dd><dt>My own patent device</dt><dd>It captures ECG and breathing together. I am now completing its first pilot study, with 30 participants, on how breathing affects the nervous system and the brain.</dd></div>
+<div class="shot"><dd><img class="open" style="--x:6%;--y:0%" src="paper3.jpg" width="1700" height="961" alt="The published article page in the International Journal of Engineering Technology and Computer Research"></dd><dt>Published paper</dt><dd>Enhancing Elderly Well-being: An Embedded Robust Fitness Tracker for Holistic Mental and Physical Health Monitoring. IJETCR, 2023.</dd></div>
+<div class="shot"><dd><img class="open" style="--x:42%;--y:42%" src="course3.jpg" width="1500" height="850" alt="A group standing outside the Department of Integrative Medicine at NIMHANS"></dd><dt>Mental health awareness training</dt><dd>I did an eight-month training at the <b>Centre for Consciousness Studies, NIMHANS</b>, and a Certification Course on Mental Health Education and Awareness.</dd></div>
+<div class="shot"><dd><img class="open" style="--x:0%;--y:100%" src="game4.jpg" width="1700" height="898" alt="Screen showing live brain waves, heart rate and breathing signals, with Saakshi wearing a blue EEG cap in the corner"></dd><dt>Sleep labs, EEG and neurofeedback</dt><dd>I have worked in sleep labs, done EEG analysis and built neurofeedback games.</dd></div>
+</dl></div></section>
 
-									<section>
-										<h4>Buttons</h4>
-										<ul class="actions">
-											<li><a href="#" class="button primary">Primary</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt">Alternate</a></li>
-										</ul>
-										<ul class="actions">
-											<li><a href="#" class="button primary large">Large</a></li>
-											<li><a href="#" class="button">Default</a></li>
-											<li><a href="#" class="button alt small">Small</a></li>
-										</ul>
-										<ul class="actions fit">
-											<li><a href="#" class="button primary fit">Fit</a></li>
-											<li><a href="#" class="button fit">Fit</a></li>
-											<li><a href="#" class="button alt fit">Fit</a></li>
-										</ul>
-										<ul class="actions fit small">
-											<li><a href="#" class="button primary fit small">Fit + Small</a></li>
-											<li><a href="#" class="button fit small">Fit + Small</a></li>
-											<li><a href="#" class="button alt fit small">Fit + Small</a></li>
-										</ul>
-										<ul class="actions">
-											<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-											<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-											<li><a href="#" class="button alt icon solid fa-check">Icon</a></li>
-										</ul>
-										<ul class="actions">
-											<li><span class="button primary disabled">Primary</span></li>
-											<li><span class="button disabled">Default</span></li>
-											<li><span class="button alt disabled">Alternate</span></li>
-										</ul>
-									</section>
+<section id="nimhans" class="gate"><div class="scene" id="gate"><img src="gate.jpg" width="1525" height="870" alt="The blue NIMHANS Bengaluru sign at the campus gate">
+<div class="lead"><h2 class="t">My days at NIMHANS</h2>
+<p>At NIMHANS I work at the Centre for Consciousness Studies. I design EEG experiments on yogic breathing and emotion regulation, and I have sat under the cap myself. I am also building a novel device to trace how breathing affects the autonomic nervous system.</p></div></div></section>
+<section class="reel"><div class="pin">
+<canvas id="eeg" aria-hidden="true"></canvas>
+<div class="reelbox"><div class="strip"><div class="row">
+<figure><img src="eeg-friend.jpg" width="1000" height="1050" alt="Saakshi with a person wearing an EEG cap"><figcaption>Me, the researcher</figcaption></figure>
+<figure><img src="lab.jpg" width="1280" height="790" alt="A group in blue gowns, caps and masks, waving and giving a thumbs up"><figcaption>Days in the animal lab</figcaption></figure>
+<figure><img src="eeg-me.jpg" width="1000" height="1250" alt="Saakshi wearing an EEG cap while gel is added"><figcaption>Me, the subject</figcaption></figure>
+<figure><img src="group.jpg" width="1180" height="860" alt="A group holding framed pictures under the trees"><figcaption>My class</figcaption></figure>
+<figure><img src="fair.jpg" width="800" height="560" alt="Screen reading Welcome to Science Fare at NIMHANS, Centre for Consciousness Studies"><figcaption>NIMHANS Science Fare</figcaption></figure>
+</div></div>
+<button type="button" class="go prev" aria-label="Previous pictures" disabled><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" class="go next" aria-label="Next pictures"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+</div></section>
 
-									<section>
-										<h4>Form</h4>
-										<form method="post" action="#">
-											<div class="row gtr-uniform">
-												<div class="col-6 col-12-xsmall">
-													<input type="text" name="demo-name" id="demo-name" value="" placeholder="Name" />
-												</div>
-												<div class="col-6 col-12-xsmall">
-													<input type="email" name="demo-email" id="demo-email" value="" placeholder="Email" />
-												</div>
-												<div class="col-12">
-													<select name="demo-category" id="demo-category">
-														<option value="">- Category -</option>
-														<option value="1">Manufacturing</option>
-														<option value="1">Shipping</option>
-														<option value="1">Administration</option>
-														<option value="1">Human Resources</option>
-													</select>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-													<label for="demo-priority-low">Low Priority</label>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-normal" name="demo-priority">
-													<label for="demo-priority-normal">Normal Priority</label>
-												</div>
-												<div class="col-4 col-12-medium">
-													<input type="radio" id="demo-priority-high" name="demo-priority">
-													<label for="demo-priority-high">High Priority</label>
-												</div>
-												<div class="col-6 col-12-medium">
-													<input type="checkbox" id="demo-copy" name="demo-copy">
-													<label for="demo-copy">Email me a copy of this message</label>
-												</div>
-												<div class="col-6 col-12-medium">
-													<input type="checkbox" id="demo-human" name="demo-human" checked>
-													<label for="demo-human">I am a human and not a robot</label>
-												</div>
-												<div class="col-12">
-													<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-												</div>
-												<div class="col-12">
-													<ul class="actions">
-														<li><input type="submit" value="Send Message" /></li>
-														<li><input type="reset" value="Reset" class="alt" /></li>
-													</ul>
-												</div>
-											</div>
-										</form>
-									</section>
+<section id="listening" class="view"><h2 class="t">I like listening, and helping people find their joy again</h2>
+<div class="sky"><img src="circle.jpg" width="1320" height="540" alt="People sitting in a circle, talking and listening, seen from above"></div></section>
+<section class="band"><div class="in">
+<h3 class="how">How I work with people</h3>
+<div class="work">
+<div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0" /> <path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4" /></svg></span><h3>I listen first</h3><p>With empathy and without judgement, so a person can speak in their own words, in Hindi or English.</p></div>
+<div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3" /> <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /> <path d="m21 3 1 11h-2" /> <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /> <path d="M3 4h8" /></svg></span><h3>I build trust</h3><p>A good therapeutic bond comes before any technique.</p></div>
+<div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="M12 11h4" /> <path d="M12 16h4" /> <path d="M8 11h.01" /> <path d="M8 16h.01" /></svg></span><h3>I look closely</h3><p>I use psychological tests such as the Thematic Apperception Test (TAT), anxiety tests and depression inventories, and write clear reports.</p></div>
+</div>
+</div></section>
+<section id="channel"><div class="in tube">
+<img src="video.jpg" width="700" height="1224" alt="A frame from one of Saakshi’s videos, about anxiety and discomfort">
+<div><h2 class="t">I explain the mind on YouTube</h2>
+<p>On my channel, Drill To Unconscious (<b>@drilltounconscious</b>), I take everyday hurts and explain the psychology behind them.</p>
+<ul><li>Why being ignored hurts so much</li><li>Why you get so angry at your partner</li><li>Why some people show no grief</li></ul>
+<a class="watch" href="https://www.youtube.com/@drilltounconscious" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M9.5 7.2v9.6l7.4-4.8z"/></svg>Click to watch my YouTube channel</a></div>
+</div></section>
+<section id="animals" class="lilac"><div class="in">
+<div class="hear"><h2 class="t">Lastly, my love for animals taught me empathy, compassion and patience</h2>
+<img class="open" src="cat.jpg" width="780" height="1040" alt="Saakshi holding a ginger cat close"></div>
+<div class="soft">
+<img src="birds.jpg" width="800" height="1060" alt="Bright parakeets resting on Saakshi’s head and hands">
+<img src="kitten.jpg" width="700" height="1120" alt="Saakshi cradling a small kitten">
+<img src="dog.jpg" width="960" height="1280" alt="Saakshi and a curly brown dog looking at each other, its paw on Saakshi">
+<img src="whitecat.jpg" width="900" height="1200" alt="A ginger and white cat resting while a hand strokes its head">
+</div></div></section>
+</main>
 
-									<section>
-										<h4>Image</h4>
-										<h5>Fit</h5>
-										<span class="image fit"><img src="images/banner.jpg" alt="" /></span>
-										<div class="box alt">
-											<div class="row gtr-50 gtr-uniform">
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic03.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic01.jpg" alt="" /></span></div>
-												<div class="col-4"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-											</div>
-										</div>
-										<h5>Left &amp; Right</h5>
-										<p><span class="image left"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-										<p><span class="image right"><img src="images/avatar.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-									</section>
+<section id="resume" aria-label="My resume"><div class="sheet">
+<div class="head"><div><h2>Saakshi Goswami</h2>
+<p class="role"><b>Psychology and Neuroscience | Psychological Testing, Reports and Counselling</b></p>
+<p><b>National Institute of Mental Health and Neuro Sciences (NIMHANS)</b></p>
+<p>Bengaluru, India | <a href="mailto:10sakshi1999@gmail.com">10sakshi1999@gmail.com</a></p></div>
+<img src="resume-photo.jpg" width="480" height="600" alt="Portrait of Saakshi Goswami"></div>
+<h3>Profile</h3>
+<p>I bring <b>double master’s</b> training in <b>Clinical Psychology and Neuroscience</b>, a <b>bachelor’s in engineering</b> and more than three years in industry, which led me to switch to psychology. My research skills include <b>EEG and ECG</b> signal processing and designing experiments. I am also working on my own <b>patent device</b>, which tracks <b>breath and ECG simultaneously</b> to give a <b>breathing feedback intervention</b>. I am looking for <b>paid part-time remote work in online counselling and psychological testing</b>, under a psychologist’s supervision.</p>
+<h3>Education</h3>
+<p class="r"><span><b>M.A. Clinical Psychology</b></span><span>Completed</span></p>
+<p class="r"><span><b>M.Sc. Neuroscience</b>, <b>NIMHANS</b>, Bengaluru</span><span>2025 – 2027</span></p>
+<p class="r"><span><b>B.Tech Electronics and Communication Engineering</b>, Rajasthan Technical University, 80%</span><span>2018 – 2022</span></p>
+<h3>Research and innovation experience</h3>
+<p class="r"><span><b>Research Trainee</b>, <b>Centre for Consciousness Studies</b>, <b>NIMHANS</b></span><span>January 2025 – present</span></p>
+<ul><li>Study how yogic breathing affects emotion regulation and brain activity, using EEG</li><li>Design EEG experiments and analyse the recordings</li><li>Built a real-time neurofeedback game that trains alpha brain rhythms through controlled breathing</li></ul>
+<p><b>Inventor</b>, own <b>patent device</b></p>
+<ul><li>Working on a device that tracks breath and ECG simultaneously to give a breathing feedback intervention</li></ul>
+<h3>Industry and creator experience</h3>
+<p><b>Mental Health Awareness Training</b>, <b>NIMHANS</b>, Bengaluru</p>
+<p class="r"><span><b>Decision Science Analyst</b>, Accenture, Bengaluru</span><span>From August 2023</span></p>
+<ul><li>Analysed data for business decisions and wrote clear technical documentation</li></ul>
+<p class="r"><span><b>Data Analyst</b>, Aavas Financiers, Jaipur</span><span>November 2021 – June 2023</span></p>
+<ul><li>Led data projects with senior management and carried out market research</li></ul>
+<p><b>Content Creator</b>, own YouTube channel</p>
+<ul><li>Create and run my own channel, <a href="https://www.youtube.com/@drilltounconscious" target="_blank" rel="noopener">@drilltounconscious</a></li></ul>
+<h3>Training and publication</h3>
+<ul><li>Certification Course on Mental Health Education and Awareness</li><li>International Symposium on Sleep, Consciousness and Well-Being, <b>NIMHANS</b></li><li>Goswami, S., &amp; Goswami, U. (2023). Enhancing Elderly Well-being: An Embedded Robust Fitness Tracker for Holistic Mental and Physical Health Monitoring. IJETCR, 11(03), 1–9.</li></ul>
+<h3>Skills and tools</h3>
+<ul><li><b>Psychology skills:</b> empathy, active listening, building a therapeutic bond, a non-judgemental approach</li><li><b>Research skills: EEG and ECG</b> signal processing, <b>experimental design</b></li><li><b>Languages:</b> Hindi and English</li><li><b>Tools:</b> MNE-Python, MATLAB, EEG BrainVision Analyzer, Python, SQL, Power BI, statistical analysis</li></ul>
+</div></section>
 
-								</div>
-							</section>
-						-->
+<footer id="contact">
+<img src="hill.jpg" width="1200" height="1600" alt="Saakshi sitting on a grassy hilltop, facing the mist">
+<div class="fog" aria-hidden="true"></div>
+<div class="talk"><div class="in">
+<h2 class="t">Let’s talk</h2>
+<p>I am looking for paid part-time, remote work as a counsellor, under a psychologist’s supervision.</p>
+<a class="mail" href="mailto:10sakshi1999@gmail.com">10sakshi1999@gmail.com</a>
+<button type="button" id="copy">Copy email address</button>
+<p class="links"><a class="watch" href="https://www.youtube.com/@drilltounconscious" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M9.5 7.2v9.6l7.4-4.8z"/></svg>Click to watch my YouTube channel</a></p>
+</div></div>
+</footer>
+<script>
+const c=document.getElementById('copy');c.onclick=async()=>{try{await navigator.clipboard.writeText('10sakshi1999@gmail.com');c.textContent='Email address copied'}catch(e){const r=document.createRange();r.selectNodeContents(document.querySelector('.mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);c.textContent='Email selected, press Ctrl+C'}setTimeout(()=>c.textContent='Copy email address',2600)};
 
-					</div>
-
-				<!-- Footer 
-					<section id="footer">
-						<div class="container">
-							<ul class="copyright">
-								<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-					</section>-->
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-</html>
+const $=(q,r=document)=>[...r.querySelectorAll(q)],root=document.documentElement,btn=document.getElementById('motion');
+$('.t').forEach(h=>{const ws=h.textContent.split(' ');h.textContent='';ws.forEach((w,n)=>{const a=document.createElement('span'),b=document.createElement('i');a.className='w';b.textContent=w;b.style.setProperty('--n',n);a.append(b);h.append(a,' ')})});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in-view')}),{threshold:.2});$('.t,.tube ul,.duo,.hear,.shot dd').forEach(x=>io.observe(x));
+let on=false,frame=0;const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>1-Math.pow(1-x,3);
+const ol=$('ol')[0],lis=$('li',ol),shots=$('.stage img'),gate=document.getElementById('gate'),soft=$('.soft')[0],eeg=document.getElementById('eeg'),ec=eeg.getContext('2d');
+function scrollBits(){if(root.classList.contains('cv'))return;const H=innerHeight;
+ let b=ol.getBoundingClientRect();const p=cl((H*.62-b.top)/b.height);ol.style.setProperty('--p',p);
+ let k=0;lis.forEach((l,i)=>{const y=l.getBoundingClientRect().top;l.classList.toggle('on',y<H*.62);if(y<H*.52)k=i});
+ const s=[0,1,1,2][k];shots.forEach((m,i)=>m.classList.toggle('on',i<=s));
+ b=gate.getBoundingClientRect();gate.style.setProperty('--p',ease(cl((H-b.top)/(H*.85))));
+ b=soft.getBoundingClientRect();soft.style.setProperty('--p',ease(cl((H*.78-b.top)/(H*.55))));
+ $('.drift').forEach(m=>{const r=m.parentElement.getBoundingClientRect();m.style.transform=`translateY(${(cl((r.top+r.height/2)/H,-.5,1.5)-.5)*m.dataset.d*1.6}px)`});
+}
+function wave(t){const w=eeg.clientWidth,h=eeg.clientHeight,d=Math.min(devicePixelRatio||1,2);if(eeg.width!==Math.round(w*d)){eeg.width=Math.round(w*d);eeg.height=Math.round(h*d)}
+ ec.setTransform(d,0,0,d,0,0);ec.clearRect(0,0,w,h);ec.lineWidth=1.6;ec.lineJoin='round';
+ [['#2f6570',10.2,1],['#8a7bb0',6.1,2.3],['#c08a3a',18.4,4.1]].forEach(([c,f,s],i)=>{ec.strokeStyle=c;ec.beginPath();const y=h*(i+.5)/3;
+ for(let x=0;x<=w;x+=2){const u=x/150+t*.9,a=.35+.65*Math.pow(Math.sin(u*.55+s)*.5+.5,2);ec.lineTo(x,y+h*.095*a*(Math.sin(u*f)+.45*Math.sin(u*f*1.73+s)+.3*Math.sin(u*2.1+s)))}ec.stroke()})}
+// Left and right buttons for the NIMHANS pictures
+{const st=$('.strip')[0],[pv,nx]=$('.go'),fs=$('.strip figure'),pad=()=>parseFloat(getComputedStyle($('.row')[0]).paddingLeft),upd=()=>{pv.disabled=st.scrollLeft<8;nx.disabled=st.scrollLeft>st.scrollWidth-st.clientWidth-8},
+ go=d=>{const x=st.scrollLeft+pad(),L=fs.map(f=>f.offsetLeft),W=st.clientWidth*.8,n=d>0?L.find(l=>l>x+40)??1e6:L.filter(l=>l<x-40).pop()??0,t=d>0?Math.min(n,x+W*1.15):Math.max(n,x-W*1.15);st.scrollTo({left:t-pad(),behavior:on?'smooth':'auto'})};
+ pv.onclick=()=>go(-1);nx.onclick=()=>go(1);st.onscroll=upd;addEventListener('resize',upd);upd()}
+const seen=x=>{const b=x.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight};let last=0;
+function loop(m){if(!on)return;frame=requestAnimationFrame(loop);scrollBits();if(m-last<30)return;last=m;if(seen(eeg))wave(m/1000)}
+function set(v){on=v;root.classList.toggle('mo',v);btn.textContent=v?'Pause motion':'Play motion';cancelAnimationFrame(frame);
+ if(v)frame=requestAnimationFrame(loop);else{ol.style.removeProperty('--p');gate.style.removeProperty('--p');soft.style.removeProperty('--p');$('.drift').forEach(m=>m.style.transform='');shots.forEach((m,i)=>m.classList.toggle('on',i===0));wave(3)}}
+// "My resume" opens as its own tab; every other link in the menu goes back to the story.
+$('nav a').forEach(a=>a.onclick=e=>{e.preventDefault();const id=a.getAttribute('href').slice(1),cv=id==='resume';root.classList.toggle('cv',cv);
+ if(cv||id==='home')scrollTo({top:0,behavior:'instant'});else document.getElementById(id).scrollIntoView()});
+btn.removeAttribute('aria-pressed');btn.onclick=()=>set(!on);set(!matchMedia('(prefers-reduced-motion:reduce)').matches);
+</script></body></html>
