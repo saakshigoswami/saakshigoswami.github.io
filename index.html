@@ -43,8 +43,14 @@ nav a{text-decoration:none;padding:6px 15px;border-radius:99px;border:1px solid 
 h1{font-size:clamp(56px,7.6vw,128px);line-height:.96}
 .name p{font-size:clamp(18px,1.6vw,23px);line-height:1.55;margin-top:28px;max-width:28em;font-weight:500}
 
-.now{display:flex;align-items:center;gap:18px;margin-top:28px;max-width:640px}.now img{width:78px;flex:none}.name .now p{margin:0;max-width:410px}
-.name .seek{width:fit-content;margin-top:24px;padding:16px 24px;border-radius:10px;font-weight:700;color:#fff;background:var(--river);box-shadow:0 10px 24px rgba(31,51,56,.2)}
+.now{margin-top:26px}.name .now p{margin:0;max-width:27em}
+/* the little brain walks along the top edge of the green box */
+.floor{width:fit-content;max-width:100%}.lane{--ph:104px;position:relative;height:var(--ph);margin-top:14px}
+.pal{position:absolute;left:0;bottom:-2px;width:calc(var(--ph)*1.1);height:var(--ph);will-change:transform}
+.pal i{position:absolute;inset:0;background:url(brain-walk.webp) calc(var(--f,2)*12.5%) 0/900% 100% no-repeat;transform:translateY(var(--b,0px)) scaleX(var(--s,1))}
+.pal b{position:absolute;z-index:1;left:88%;top:-8px;padding:3px 13px 4px;border-radius:16px 16px 16px 3px;background:#fff;color:var(--ink);font-size:18px;line-height:1.4;white-space:nowrap;box-shadow:0 4px 14px rgba(31,51,56,.18);transform-origin:0 100%;transition:transform .22s cubic-bezier(.3,1.6,.5,1),opacity .15s}
+.pal.hush b{transform:scale(.3);opacity:0}
+.name .seek{width:fit-content;margin-top:0;padding:16px 24px;border-radius:10px;font-weight:700;color:#fff;background:var(--river);box-shadow:0 10px 24px rgba(31,51,56,.2)}
 
 /* who */
 .who{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,7vw,110px);align-items:center}
@@ -189,7 +195,7 @@ button:hover{background:var(--river)}
  nav{gap:9px 8px;padding:13px var(--pad);font-size:16px}nav a{padding:7px 13px}
  .view{display:block}.view h2{padding:26px 20px 20px}
  nav{justify-content:flex-start}
- .name{margin:0;padding:8px var(--pad) 56px}.name p{margin-top:18px}.now{gap:14px;margin-top:20px}.now img{width:64px}
+ .name{margin:0;padding:8px var(--pad) 56px}.name p{margin-top:18px}.now{margin-top:20px}.lane{--ph:92px}
  h1{font-size:clamp(52px,16vw,96px)}
  .who,.way,.lead,.hear,.work,.tube{grid-template-columns:1fr}
  .way{display:flex;flex-direction:column}
@@ -210,8 +216,9 @@ button:hover{background:var(--river)}
 <div class="me"><img src="cover.jpg" width="1200" height="1600" alt="Saakshi in a lavender kurta, smiling, resting one cheek on a hand"></div>
 <div class="name">
 <h1 class="t">Saakshi Goswami</h1>
-<div class="now"><p>Currently at the <b>National Institute of Mental Health and Neuro Sciences (NIMHANS)</b>, Bengaluru</p><img src="brain.png" width="280" height="292" alt=""></div>
-<p class="seek">Actively looking for a part-time consulting psychologist/therapist role</p>
+<div class="now"><p>Currently at the <b>National Institute of Mental Health and Neuro Sciences (NIMHANS)</b>, Bengaluru</p></div>
+<div class="floor"><div class="lane" aria-hidden="true"><div class="pal"><b>Hi!</b><i></i></div></div>
+<p class="seek">Actively looking for a part-time consulting psychologist/therapist role</p></div>
 </div>
 </header>
 
@@ -359,9 +366,18 @@ function wave(t){const w=eeg.clientWidth,h=eeg.clientHeight,d=Math.min(devicePix
  go=d=>{const x=st.scrollLeft+pad(),L=fs.map(f=>f.offsetLeft),W=st.clientWidth*.8,n=d>0?L.find(l=>l>x+40)??1e6:L.filter(l=>l<x-40).pop()??0,t=d>0?Math.min(n,x+W*1.15):Math.max(n,x-W*1.15);st.scrollTo({left:t-pad(),behavior:on?'smooth':'auto'})};
  pv.onclick=()=>go(-1);nx.onclick=()=>go(1);st.onscroll=upd;addEventListener('resize',upd);upd()}
 const seen=x=>{const b=x.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight};let last=0;
-function loop(m){if(!on)return;frame=requestAnimationFrame(loop);scrollBits();if(m-last<30)return;last=m;if(seen(eeg))wave(m/1000)}
+// The brain: walk to a random spot, turn to the visitor, wave and say hi, smile, walk on.
+const lane=$('.lane')[0],pal=$('.pal')[0],br={x:0,to:0,mode:'walk',t:0,m:0};
+const face=(f,s=1,b=0)=>{pal.style.setProperty('--f',f);pal.style.setProperty('--s',s);pal.style.setProperty('--b',b+'px')};
+function brain(m){const dt=Math.min(60,m-br.m||0),max=Math.max(0,lane.clientWidth-pal.offsetWidth);br.m=m;br.t+=dt;br.x=Math.min(br.x,max);
+ if(br.mode==='walk'){const d=br.to-br.x,dir=d<0?-1:1,step=.062*dt;
+  if(Math.abs(d)<=step){br.x=br.to;br.mode='hi';br.t=0}else{br.x+=dir*step;const k=Math.floor(br.t/210)%2;face(br.t<130?4:k?6:5,-dir,k?-3:0)}}
+ if(br.mode==='hi'){const t=br.t;pal.classList.toggle('hush',t<350||t>2700);face(t<350?1:t<2700?(Math.floor((t-350)/290)%2?7:2):8);
+  if(t>3700){br.mode='walk';br.t=0;pal.classList.add('hush');const far=max*(.35+Math.random()*.5);br.to=br.x>max/2?Math.max(0,br.x-far):Math.min(max,br.x+far)}}
+ pal.style.transform=`translateX(${br.x}px)`}
+function loop(m){if(!on)return;frame=requestAnimationFrame(loop);if(seen(lane))brain(m);scrollBits();if(m-last<30)return;last=m;if(seen(eeg))wave(m/1000)}
 function set(v){on=v;root.classList.toggle('mo',v);btn.textContent=v?'Pause motion':'Play motion';cancelAnimationFrame(frame);
- if(v)frame=requestAnimationFrame(loop);else{ol.style.removeProperty('--p');gate.style.removeProperty('--p');soft.style.removeProperty('--p');$('.drift').forEach(m=>m.style.transform='');shots.forEach((m,i)=>m.classList.toggle('on',i===0));wave(3)}}
+ if(v){pal.classList.add('hush');Object.assign(br,{mode:'walk',t:0,to:Math.max(0,lane.clientWidth-pal.offsetWidth)*.6});frame=requestAnimationFrame(loop)}else{pal.classList.remove('hush');face(2);ol.style.removeProperty('--p');gate.style.removeProperty('--p');soft.style.removeProperty('--p');$('.drift').forEach(m=>m.style.transform='');shots.forEach((m,i)=>m.classList.toggle('on',i===0));wave(3)}}
 // "My resume" opens as its own tab; every other link in the menu goes back to the story.
 $('nav a').forEach(a=>a.onclick=e=>{e.preventDefault();const id=a.getAttribute('href').slice(1),cv=id==='resume';root.classList.toggle('cv',cv);
  if(cv||id==='home')scrollTo({top:0,behavior:'instant'});else document.getElementById(id).scrollIntoView()});
