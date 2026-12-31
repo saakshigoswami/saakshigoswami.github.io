@@ -366,25 +366,23 @@ function wave(t){const w=eeg.clientWidth,h=eeg.clientHeight,d=Math.min(devicePix
  go=d=>{const x=st.scrollLeft+pad(),L=fs.map(f=>f.offsetLeft),W=st.clientWidth*.8,n=d>0?L.find(l=>l>x+40)??1e6:L.filter(l=>l<x-40).pop()??0,t=d>0?Math.min(n,x+W*1.15):Math.max(n,x-W*1.15);st.scrollTo({left:t-pad(),behavior:on?'smooth':'auto'})};
  pv.onclick=()=>go(-1);nx.onclick=()=>go(1);st.onscroll=upd;addEventListener('resize',upd);upd()}
 const seen=x=>{const b=x.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight};let last=0;
-// The brain: walks to a spot, spins all the way round on the way, then stops to say hi or to think.
-const lane=$('.lane')[0],pal=$('.pal')[0],br={x:0,to:0,mode:'walk',t:0,m:0,n:0,spin:null};
+// The brain: walks to the centre and says hi, on to one end, turns round there, and comes back through the centre.
+const lane=$('.lane')[0],pal=$('.pal')[0],br={x:0,to:0,mode:'walk',t:0,m:0,n:0};
 const face=(f,s=1,b=0)=>{pal.style.setProperty('--f',f);pal.style.setProperty('--s',s);pal.style.setProperty('--b',b+'px')};
-const SPIN=[10,11,12,13,4,1,14,10],TURN=[10,11,12,13],next=(m,t=0)=>{br.mode=m;br.t=t};
-function brain(m){const dt=Math.min(60,m-br.m||0),max=Math.max(0,lane.clientWidth-pal.offsetWidth);br.m=m;br.t+=dt;br.x=Math.min(br.x,max);br.to=Math.min(br.to,max);
+const STOP=[.5,1,.5,0],TURN=[10,11,12,13],next=(m,t=0)=>{br.mode=m;br.t=t};
+function brain(m){const dt=Math.min(60,m-br.m||0),max=Math.max(0,lane.clientWidth-pal.offsetWidth);br.m=m;br.t+=dt;br.x=Math.min(br.x,max);br.to=max*STOP[br.n%4];
  const t=br.t;
  if(br.mode==='turn'){const k=Math.floor(t/125);k<4?face(TURN[k],-br.dir):next('walk')}
- if(br.mode==='spin'){const k=Math.floor(t/140);if(k<8){face(SPIN[k],br.dir,k%2?-2:0);br.x=Math.max(0,Math.min(max,br.x+br.dir*.02*dt))}else next('walk')}
  if(br.mode==='walk'){const d=br.to-br.x,step=.062*dt;br.dir=d<0?-1:1;
-  if(Math.abs(d)<=step){br.x=br.to;br.n++;next(br.n%2?'hi':'think')}
-  else{br.x+=br.dir*step;const k=Math.floor(br.t/210)%2;face(k?6:5,-br.dir,k?-3:0);if(br.spin!==null&&(br.x-br.spin)*br.dir>0){br.spin=null;next('spin')}}}
+  if(Math.abs(d)<=step){br.x=br.to;next(br.n%4===1?'think':'hi')}
+  else{br.x+=br.dir*step;const k=Math.floor(br.t/210)%2;face(k?6:5,-br.dir,k?-3:0);}}
  if(br.mode==='hi'){const t=br.t;pal.classList.toggle('hush',t<350||t>2700);face(t<150?14:t<350?1:t<2700?(Math.floor((t-350)/290)%2?7:2):8,t<150?br.dir:1);if(t>3600)leave(max)}
  if(br.mode==='think'){const t=br.t;face(t<150?14:t<300?1:t<2000?16:t<2900?15:17,t<150?br.dir:1);if(t>3600)leave(max)}
  pal.style.transform=`translateX(${br.x}px)`}
-function leave(max){pal.classList.add('hush');const was=br.dir,far=max*(.6+Math.random()*.4);br.to=br.x>max/2?Math.max(0,br.x-far):Math.min(max,br.x+far);br.dir=br.to<br.x?-1:1;
- br.spin=Math.abs(br.to-br.x)>70?(br.x+br.to)/2:null;next(br.dir!==was?'turn':'walk')}
+function leave(max){pal.classList.add('hush');const was=br.dir;br.n++;br.dir=max*STOP[br.n%4]<br.x?-1:1;next(br.dir!==was?'turn':'walk')}
 function loop(m){if(!on)return;frame=requestAnimationFrame(loop);if(seen(lane))brain(m);scrollBits();if(m-last<30)return;last=m;if(seen(eeg))wave(m/1000)}
 function set(v){on=v;root.classList.toggle('mo',v);btn.textContent=v?'Pause motion':'Play motion';cancelAnimationFrame(frame);
- if(v){pal.classList.add('hush');{const w=Math.max(0,lane.clientWidth-pal.offsetWidth);Object.assign(br,{mode:'walk',t:0,dir:1,to:w*.75,spin:br.x<w*.3?w*.38:null})};frame=requestAnimationFrame(loop)}else{pal.classList.remove('hush');face(2);ol.style.removeProperty('--p');gate.style.removeProperty('--p');soft.style.removeProperty('--p');$('.drift').forEach(m=>m.style.transform='');shots.forEach((m,i)=>m.classList.toggle('on',i===0));wave(3)}}
+ if(v){pal.classList.add('hush');next('walk');frame=requestAnimationFrame(loop)}else{pal.classList.remove('hush');face(2);ol.style.removeProperty('--p');gate.style.removeProperty('--p');soft.style.removeProperty('--p');$('.drift').forEach(m=>m.style.transform='');shots.forEach((m,i)=>m.classList.toggle('on',i===0));wave(3)}}
 // "My resume" opens as its own tab; every other link in the menu goes back to the story.
 $('nav a').forEach(a=>a.onclick=e=>{e.preventDefault();const id=a.getAttribute('href').slice(1),cv=id==='resume';root.classList.toggle('cv',cv);
  if(cv||id==='home')scrollTo({top:0,behavior:'instant'});else document.getElementById(id).scrollIntoView()});
